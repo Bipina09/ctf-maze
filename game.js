@@ -61,80 +61,80 @@ document.addEventListener('keyup', (e) => {
 // Cybersecurity Questions Database
 const questionsDatabase = [
     {
-        question: "What should you do if you receive an email from an unknown sender asking for your password?",
+        question: "You get a text message saying: 'Your bank account has been locked. Click here to verify your identity: bit.ly/xK9mQ'. What should you do?",
         options: [
-            "Reply with your password immediately",
-            "Forward the email to all your friends",
-            "Delete the email and never share your password",
-            "Click all the links in the email"
+            "Click the link quickly before your account gets deleted",
+            "Reply to the text with your account number to verify",
+            "Ignore the link and contact your bank directly using their official website or phone number",
+            "Forward the message to your friends so they can check their accounts too"
         ],
         correct: 2,
         points: 20
     },
     {
-        question: "Which of these is a strong password?",
+        question: "You're signing up for a new app and it asks to 'Log in with Google' instead of creating a new account. A friend says this is dangerous. What's the real risk?",
         options: [
-            "123456",
-            "MyDog2023!",
-            "password",
-            "abcd"
+            "Google will steal all your data from the new app",
+            "If your Google account is compromised, the attacker also gains access to every app linked to it",
+            "There is no risk — it's always safer than creating a new password",
+            "The app will be able to read all your Gmail emails automatically"
         ],
         correct: 1,
         points: 20
     },
     {
-        question: "When you see a lock icon (🔒) in your browser's address bar, what does it mean?",
+        question: "You're at a coffee shop and connect to 'CoffeeShop_Free_WiFi'. You notice there's also 'CoffeeShop_Guest' which the barista confirms is official. What could the first network be?",
         options: [
-            "The website connection is secure",
-            "The website is broken",
-            "You need to pay money",
-            "The website is slow"
-        ],
-        correct: 0,
-        points: 20
-    },
-    {
-        question: "What should you do before downloading software from the internet?",
-        options: [
-            "Download from any website you find",
-            "Never read reviews or check ratings",
-            "Always click 'Yes' to everything",
-            "Check if it's from a trusted source"
-        ],
-        correct: 3,
-        points: 20
-    },
-    {
-        question: "If your computer starts running very slowly and shows lots of pop-ups, what might be wrong?",
-        options: [
-            "It's perfectly normal",
-            "It might have malware or viruses",
-            "It needs more coffee",
-            "Nothing is wrong"
+            "A backup network the shop set up for overflow traffic",
+            "A rogue hotspot set up by an attacker to intercept your traffic",
+            "A government-monitored network for public safety",
+            "A faster premium network the shop forgot to password-protect"
         ],
         correct: 1,
         points: 20
     },
     {
-        question: "What's a good habit when using public Wi-Fi?",
+        question: "Your friend emails you a Google Docs link to a shared project. When you click it, the page asks you to re-enter your Google username and password. What's likely happening?",
         options: [
-            "Always do online banking on public Wi-Fi",
-            "Share your personal information with everyone",
-            "Avoid accessing sensitive information like bank accounts",
-            "Keep Wi-Fi password as '123456'"
+            "Google requires re-authentication for shared documents",
+            "Your session expired and this is a normal security measure",
+            "This is likely a phishing page designed to steal your Google credentials",
+            "Your friend's document has extra security enabled"
         ],
         correct: 2,
         points: 20
     },
     {
-        question: "How often should you update your passwords?",
+        question: "You download a free PDF converter from a website. After installing it, your browser homepage changes and new toolbars appear. What most likely happened?",
         options: [
-            "Never, once is enough",
-            "Only when you forget them",
-            "Every 5 years",
-            "Regularly, especially for important accounts"
+            "The PDF converter updated your browser for better compatibility",
+            "The installer bundled adware or a potentially unwanted program (PUP) with the software",
+            "Your browser automatically customized itself to work with the new software",
+            "This is normal behavior for all free software downloads"
         ],
-        correct: 3,
+        correct: 1,
+        points: 20
+    },
+    {
+        question: "You receive an urgent email from your 'boss' asking you to buy gift cards and send the codes immediately. The email address looks slightly off: boss.name@company-hr.com instead of boss.name@company.com. What is this?",
+        options: [
+            "A legitimate request — your boss probably just used a different email",
+            "A social engineering attack using impersonation and urgency to trick you",
+            "An automated email from the company's HR system",
+            "A test email sent by your company's IT department"
+        ],
+        correct: 1,
+        points: 20
+    },
+    {
+        question: "You plug a USB drive you found in the parking lot into your computer to see who it belongs to. What's the worst that could happen?",
+        options: [
+            "Nothing — USB drives are just storage devices and can't run code",
+            "The drive could auto-execute malware that installs a backdoor or ransomware on your system",
+            "It will just show you the owner's files so you can return it",
+            "Your antivirus will always catch anything harmful on the drive"
+        ],
+        correct: 1,
         points: 20
     },
     {
